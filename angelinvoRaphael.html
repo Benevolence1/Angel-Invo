@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/xp.css"
+>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hydra.js/3.11.0/hydra.min.js">  </script>
+
+    <link rel="stylesheet" href="/Practice Sites (for interests and in general)/CSS File for Practice Sites/angelinvoRaphael.css">
+    <title>Angel Invo</title>
+</head>
+<body>
+    <!-- <canvas id="hydraCanvas"></canvas> -->
+     <!-- make a loading screen when invocate button is pressed -->
+      <!-- using hydra canvas -->
+  
+   <div class="wrapperMain">
+    <!-- WindowsXg4 thing -->
+ <div class="window" style="width: 1200px">
+  <div class="title-bar">
+    <div class="title-bar-text">Calling Raphael</div>
+    <div class="title-bar-controls">
+      <button aria-label="Minimize"></button>
+      <button aria-label="Maximize"></button>
+      <button aria-label="Close"></button>
+    </div>
+  </div>
+      
+
+          <div class="active" id="hydraloadingani" >
+<canvas id="hydraCanvas"></canvas>
+ </div>
+  <div class="window-body">
+     <div class="wrapper">
+    <div class="main">
+  
+    <div class="Lside">
+        <img height="120px" width="240px" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmhjdGNyaXUyeTh4b2x5emY0d3U3bG5vMmo5b2FvZnk3dWE0M3BhZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nWF3AYzIGCrg4/giphy.gif" alt="" srcset="">
+           <img width="240px" height="220px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Accademia_-_Archangel_Raphael_and_Tobit_by_Titian.jpg/960px-Accademia_-_Archangel_Raphael_and_Tobit_by_Titian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="" srcset="">
+                <img width="240px" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDRuaHdqc2E5djh6bGtyNDJjeDExNnd6anU4enN4dm9zMDEzcjh3biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgC2RzpbE7vBZ6M/giphy.gif" alt="" srcset="">
+                        <img height="260px" width="240px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Saint_Raphael.JPG/960px-Saint_Raphael.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="" srcset="">
+
+    </div>
+    <div class="centerContent">
+      <div class="angel">
+          <header>
+        <h1 style="display:inline" id="angelName">Archangel Raphael
+               </h1>
+               
+          <!-- Canvas/Image -->
+           
+        
+            <img id="placeholder" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sigil_of_Raphael.png/960px-Sigil_of_Raphael.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="" srcset="">
+          <!-- Angel Information -->
+           <div class="buttons">
+            <button id="invocateButton"> Invocate</button>
+                <img style="margin-top: 20px;" height="90px" width="120px" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWNobmdmYmZwemQ2bXBnaDlwMXQ1ZjE4b3c0cTBlaDQzenJydWNnNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/uC4Ewvvnhin7CaW4sf/giphy.gif" alt="" srcset="">
+            <button id="invoHome">Home</button>
+
+        </div>
+        </header>
+     
+
+      </div> 
+
+        
+    </div>
+        <div class="Rside">
+        <img height="120px" width="240px" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmhjdGNyaXUyeTh4b2x5emY0d3U3bG5vMmo5b2FvZnk3dWE0M3BhZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nWF3AYzIGCrg4/giphy.gif" alt="" srcset="">
+           <img width="240px" height="220px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Accademia_-_Archangel_Raphael_and_Tobit_by_Titian.jpg/960px-Accademia_-_Archangel_Raphael_and_Tobit_by_Titian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="" srcset="">
+                <img width="240px" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDRuaHdqc2E5djh6bGtyNDJjeDExNnd6anU4enN4dm9zMDEzcjh3biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgC2RzpbE7vBZ6M/giphy.gif" alt="" srcset="">
+                        <img height="260px" width="240px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Saint_Raphael.JPG/960px-Saint_Raphael.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="" srcset="">
+        </div>
+
+ </div>
+
+  
+
+
+
+ </div>
+    <!-- <p>There's so much room for activities!</p> -->
+  </div>
+</div>
+<!-- wrapper and everything else -->
+
+ 
+ 
+
+   </div>
+   
+</body>
+<script src="https://cdn.jsdelivr.net/npm/hydra-midi@latest/dist/index.js"></script>
+        <script src="https://unpkg.com/hydra-synth"></script>
+<script>
+  navigator.requestMIDIAccess()
+  .then(midiAccess => {
+    // MIDI is ready
+    midiAccess.inputs.forEach(input => {
+  console.log(input);
+
+let summonTimer = null;
+
+input.onmidimessage = (message) => {
+
+  console.log(message.data[2]);
+
+  if (message.data[2] > 0 && !summonTimer) {
+
+    console.log("Touch detected. Waiting 3 seconds...");
+
+    summonTimer = setTimeout(() => {
+      callUriel();
+      summonTimer = null;
+    }, 3000);
+
+  }
+};    
+
+
+});
+
+  })
+  .catch(err => {
+    console.error("MIDI access denied or not supported:", err);
+  });
+
+</script>
+<script>
+  document.getElementById("invoHome").addEventListener("click", function() {
+  window.location.href = "/Practice Sites (for interests and in general)/HTML file for Practice Sites/angelTextReplacement.html";
+});
+
+document.getElementById("invocateButton").addEventListener("click", callUriel); 
+function callUriel() {
+  // Add your invocate logic here
+  console.log("Invocate button clicked!");
+  // You can also trigger the Hydra effects or any other actions you want to perform on button click
+
+
+// const hydra = new Hydra({
+//   canvas: document.getElementById("hydraCanvas")
+// });
+
+// setResolution(
+//   window.innerWidth * window.devicePixelRatio,
+//   window.innerHeight * window.devicePixelRatio
+// )
+
+const hydra = new Hydra({
+  canvas: document.getElementById("hydraCanvas")
+});
+
+setResolution(
+  window.innerWidth * window.devicePixelRatio,
+  window.innerHeight * window.devicePixelRatio
+)
+
+
+
+s0.initImage("https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sigil_of_Raphael.png/960px-Sigil_of_Raphael.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail")
+
+s1.initImage("https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Saint_Raphael.JPG/960px-Saint_Raphael.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail")
+
+
+// src(s0)
+//   // .color(-1,1,1)
+// //   .invert(() => Math.sin(/time) * 2)
+//   .modulate(o0, ()=>Math.sin(time) * 1.3)
+//       // .rotate(1.2)
+
+//   .blend(
+//     src(s1),
+//     () => (Math.sin(time * 0.2) * 2)
+  
+//   )
+//   .modulateScale(src(s0), ()=> Math.cos(time) * 0.3)
+// // .posterize(3, 1)
+//     // .rotate(3)
+
+src(s0)
+shape(4)
+  .repeat(2,2)
+shape(4, 1, 12)
+  .scale(0.3)
+  .scrollX(Math.sin(time)*0.3)
+  src(s0)
+  .mask(
+      shape(1,0.9, )
+        .scale(0.3)
+        .scrollY(Math.sin(time)*0.3)
+  )
+
+.modulate(
+  o0,
+  0.02
+)
+
+// .kaleid(2)
+
+.blend(
+  src(s1),
+  ()=>Math.sin(time* 2)* 2
+)
+
+.modulate(o0,0.02)
+
+.pixelate(
+  ()=>990+Math.sin(time* 3)*1.5,
+  ()=>990+Math.sin(time* 1)*5)
+// .invert(Math.sin(time * 3) * 2)
+.posterize(2)
+.saturate(0.8)
+.scale(0.7)
+// .color(0.7, 0.7, 1.6)
+.saturate(0.8)
+
+.scrollY(0.3, 0.6)
+.out(o0)
+
+
+
+  
+
+// now after 5 seconds, hide the loading animation and show the hydra canvas
+setTimeout(function() {
+  document.getElementById("hydraloadingani").style.display = "none";
+//   document.getElementById("hydraCanvas").style.display = "block";
+}, 5000);
+// after 3 seconds show a different image of Uriel for the rest of the time
+// first I will get the placeholder image and after the 3 seconds of the hydra loading animation, I will change the src of the placeholder image to the image of Uriel
+setTimeout(function() {
+  document.getElementById("placeholder").src = "https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3anA5aHZqemZmYW0wZG00MjdpMnFqOW5wbDJ5a3hiMHdlcjRpcXlieiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pp9W9tuVF5NwQ/200.webp"
+}, 3000);
+// after the 3 seconds I want the dimensions to be the same as the placeholder image, so I will set the width and height of the placeholder image to be the same as the dimensions of the placeholder image
+setTimeout(function() {
+  document.getElementById("placeholder").style.width = "280px";
+  document.getElementById("placeholder").style.height = "280px";
+})
+
+document.getElementById("angelName").innerHTML = "Archangel Raphael Has Been Summoned";
+
+
+
+}
+</script>
+<!-- <script type="module" src="/Practice Sites (for interests and in general)/JS File for Practice Sites/hydratest2.js"></script> -->
+<!-- <script  type="module" src="/Practice Sites (for interests and in general)/JS File for Practice Sites/hydraMIDI.js"></script> -->
+ <!-- <script type="module" src="/Practice Sites (for interests and in general)/JS File for Practice Sites/uriel.js"></script> -->
+
+</html>     

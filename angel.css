@@ -1,0 +1,108 @@
+
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        font-family: 'Old English Text MT', cursive;
+
+}
+
+.sketch-holder{
+    display:flex;
+    justify-content: center;
+  width: 100%;
+  height: 100%;
+  /* background-color: #000000; */
+  z-index: 3;
+  display: inline-block;
+}
+
+
+
+#hydraCanvas {
+ position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  /* /* pointer-events: none;  */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 55%;
+  
+}
+
+
+.topCenter{
+    top:50%;
+    display:flex;
+    justify-content:center;
+}
+
+.header-top{
+    display:flex;
+    justify-content: center;
+    padding-left: 40px;
+}
+
+.top{
+    opacity: 90%;
+    position: absolute;
+    top:13%;
+   background-color:white;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+    /* why does width have to be 100% */
+    width: 20%;
+    padding: 30px 15px;
+    height: 70%;
+    border-radius: 180px;
+}
+
+
+.centerTop{
+    position:relative;
+     top: 70px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+  
+
+
+}
+
+.text{
+    position: relative;
+    top: 100px;
+    left: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+}
+
+.centerTop ul{
+    list-style-type: none;
+    padding: 5px 50px;
+}
+
+
+.centerTop li{
+    margin-bottom: 60px;
+    color: white;
+    text-decoration: none;
+}

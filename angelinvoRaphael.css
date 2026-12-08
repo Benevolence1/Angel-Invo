@@ -1,0 +1,148 @@
+*{
+    
+    margin:0;
+}
+body{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    
+}
+.wrapperMain{
+    display:flex;
+    justify-content: center;
+    height:900px;
+    margin-top: 40px;
+
+}
+#angelName{
+    color: rgb(0, 0, 0);
+    font-family: "Old English Text MT", "Gothic", "Blackletter", "Fraktur", "Cloister Black", "Textura", "Schwabacher", "Rotunda", "Bastarda", "Fraktur", "Gothic script";
+}
+
+
+
+#hydraloading{
+  
+ width: 400px;
+ margin-top: 90px;
+
+}
+
+#hydra{
+    width: 400px;
+    margin-top: 90px;
+}
+
+
+#hydraloadingani{
+ position: absolute;
+ /* not the north star
+ but to position everything you 
+ know */
+ top: 0;
+ left: 0;
+ background-color: rgba(132, 0, 255, 0);
+ /* so you can click through */
+ pointer-events: none;
+ /* we add the transition here
+ like a instruction that has yet to be
+ done but will be, like 'manifesting' kinda */
+ transition: 0.4s opacity ;
+ z-index: 50;
+ /* being on top of
+ everything like the hero section 
+ you know */
+ width: 100% ;
+ height: 100%;
+/* … */
+}
+
+
+#hydraCanvas{
+/* show hydra overlay */
+
+ position: absolute;
+ /* not the north star
+ but to position everything you 
+ know */
+ top: 0;
+ left: 0;
+ background-color: rgba(132, 0, 255, 0);
+ /* so you can click through */
+ pointer-events: none;
+ /* we add the transition here
+ like a instruction that has yet to be
+ done but will be, like 'manifesting' kinda */
+ transition: 0.4s opacity ;
+ z-index: 50;
+ /* being on top of
+ everything like the hero section 
+ you know */
+ width: 100% ;
+ height: 100%;
+/* … */
+
+}
+#invocateButton, #invoHome{
+
+    font-size: 20px;
+    width: 100px;
+    height: 35px;
+        font-family: "Old English Text MT", "Gothic", "Blackletter", "Fraktur", "Cloister Black", "Textura", "Schwabacher", "Rotunda", "Bastarda", "Fraktur", "Gothic script";
+
+}
+
+.wrapper{
+    display:flex;
+    justify-content: center;
+    width: 100%;
+     height:100%;
+
+}
+
+
+.main{
+    display:flex;
+    justify-content: center;
+    /* margin-top: 10%; */
+    width: 99%;
+    height:100%;
+
+}
+
+
+
+.centerContent header{
+    background-color: rgb(215, 233, 255);
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height:850px;
+    /* height: 1200px; */
+    
+}
+
+#placeholder{
+    width: 400px;
+    margin-top: 90px;
+}
+
+
+
+
+
+.Lside{
+width: 100%;
+ background-color: blue;
+}
+
+
+
+.Rside{
+
+width: 100%;
+ background-color: blue;
+
+}
