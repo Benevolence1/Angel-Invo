@@ -8,7 +8,7 @@
 >
 <script src="https://cdnjs.cloudflare.com/ajax/libs/hydra.js/3.11.0/hydra.min.js">  </script>
 
-    <link rel="stylesheet" href="/Practice Sites (for interests and in general)/CSS File for Practice Sites/angelinvo.css">
+    <link rel="stylesheet" href="angelinvo.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Angel Invo</title>
 </head>
@@ -131,14 +131,12 @@ input.onmidimessage = (message) => {
 </script>
 <script>
   document.getElementById("invoHome").addEventListener("click", function() {
-  window.location.href = "/Practice Sites (for interests and in general)/HTML file for Practice Sites/angelTextReplacement.html";
+  window.location.href = "angelTextReplacement.html";
 });
 
 document.getElementById("invocateButton").addEventListener("click", callUriel); 
 function callUriel() {
-  // Add your invocate logic here
   console.log("Invocate button clicked!");
-  // You can also trigger the Hydra effects or any other actions you want to perform on button click
 
 
 // const hydra = new Hydra({
@@ -238,8 +236,8 @@ setTimeout(function() {
 setTimeout(function() {
   document.getElementById("placeholder").src = "https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MXVtaXdraDh2eWRsYXJpcmJrYjRyZGNlNDFhZmJwZnQ5cGF0NjdvcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1Lnpp6Lvk1NU6K4Zrf/giphy.webp"
 }, 3000);
-// after the 3 seconds I want the dimensions to be the same as the placeholder image, so I will set the width and height of the placeholder image to be the same as the dimensions of the placeholder image
-setTimeout(function() {
+
+    setTimeout(function() {
   document.getElementById("placeholder").style.width = "400px";
   document.getElementById("placeholder").style.height = "400px";
 })
